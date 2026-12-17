@@ -1,0 +1,210 @@
+import type { NaturalAlternative } from '@/types/agri';
+
+export const NATURAL_ALTERNATIVES: NaturalAlternative[] = [
+  {
+    id: 'alt-urea-vermicompost',
+    conventionalProduct: 'Urea (46% Nitrogen)',
+    conventionalType: 'fertilizer',
+    conventionalPurpose: 'Rapid vegetative nitrogen boost for leaf growth and tillering',
+    naturalAlternative: 'Vermicompost + Azospirillum / Rhizobium Biofertilizer',
+    naturalAlternativeTa: 'மண்புழு உரம் + அசோஸ்பைரில்லம் / ரைசோபியம் உயிர் உரம்',
+    category: 'vermicompost',
+    ingredients: [
+      'Well-cured vermicompost (1.2–1.6% N + humic substances)',
+      'Crop-specific N-fixing bacteria (Rhizobium for pulses/groundnut; Azospirillum for paddy/vegetables)',
+    ],
+    localAvailability: 'Widely available at village FPOs, dairy cooperatives, or made in 60 days in shaded farm pits.',
+    preparationProcess: [
+      'Pre-compost cow dung and chopped farm waste for 15–20 days to remove thermal heat.',
+      'Release Eisenia fetida worms into shaded moist beds (40–50% moisture).',
+      'Harvest dark granular castings after 50–60 days and sieve through a 3 mm mesh.',
+    ],
+    applicationMethod:
+      'Incorporate vermicompost into moist soil near the root zone as a basal dose and split top-dressing; mix biofertilizer with FYM or seed slurry.',
+    appropriateCrops: ['Paddy', 'Tomato', 'Chilli', 'Banana', 'Pulses', 'Groundnut'],
+    dosage: 'Vermicompost: 2–4 tonnes/ha (basal) or 100–250g/plant; Biofertilizer: 2 kg/ha soil or 200g/10 kg seed.',
+    dosageScientificNote:
+      'Scientifically supported basal range per ICAR/TNAU organic nutrient guidelines; nitrogen release is gradual rather than immediate.',
+    frequency: 'Basal application at planting + 1–2 top-dressings at 25–30 day intervals.',
+    costEstimateInr: '₹6,000 – ₹10,000 / acre (lower if produced on-farm using own dung)',
+    limitations: [
+      'Contains ~1.5% N compared to 46% N in Urea — cannot supply a sudden high-N rescue dose in severely deficient standing crops.',
+      'Requires moist soil and 2–3 weeks of microbial mineralization for peak nutrient availability.',
+    ],
+    precautions: [
+      'Never expose vermicompost or biofertilizers to direct midday sun.',
+      'Avoid chemical fungicide drenches immediately after applying biofertilizers.',
+    ],
+  },
+  {
+    id: 'alt-dap-psb-rockphosphate',
+    conventionalProduct: 'DAP (Di-Ammonium Phosphate)',
+    conventionalType: 'fertilizer',
+    conventionalPurpose: 'Early root establishment and phosphorus supply at sowing',
+    naturalAlternative: 'Phosphate-Rich Organic Manure (PROM) + PSB + Enriched Compost',
+    naturalAlternativeTa: 'பாஸ்பரஸ் செறிந்த இயற்கை உரம் (PROM) + பாஸ்போபாக்டீரியா',
+    category: 'compost',
+    ingredients: [
+      'Well-decomposed compost or farmyard manure',
+      'Finely ground Rock Phosphate (where permitted/available)',
+      'Phosphate Solubilizing Bacteria (Bacillus megaterium)',
+    ],
+    localAvailability: 'PSB available at agriculture extension centers & FPOs; compost prepared locally.',
+    preparationProcess: [
+      'Mix 100 kg well-decomposed compost with 2 kg PSB culture and keep moist under shade for 7–10 days.',
+      'If preparing PROM, co-compost finely ground rock phosphate with organic matter for 45–60 days.',
+    ],
+    applicationMethod: 'Band-place in planting furrows or root zone before sowing/transplanting.',
+    appropriateCrops: ['Groundnut', 'Pulses', 'Paddy', 'Tomato', 'Turmeric'],
+    dosage: 'Enriched compost: 2–3 tonnes/ha; PSB liquid/carrier: 2 kg (carrier) or 500 ml (liquid) per acre.',
+    dosageScientificNote:
+      'PSB solubilizes existing bound soil phosphorus via organic acids; effectiveness depends on soil pH and organic matter.',
+    frequency: 'Once at basal land preparation / sowing.',
+    costEstimateInr: '₹2,800 – ₹5,500 / acre',
+    limitations: [
+      'In soils with very low native phosphorus (<10 kg/ha available P), PSB alone cannot create phosphorus out of nothing — rock phosphate or basal P source is needed.',
+      'Solubilization slows down in waterlogged or extremely acidic/alkaline soils.',
+    ],
+    precautions: [
+      'Test soil P levels every 2 years before eliminating all mineral P inputs.',
+      'Maintain adequate soil moisture after PSB application.',
+    ],
+  },
+  {
+    id: 'alt-imidacloprid-neem',
+    conventionalProduct: 'Imidacloprid / Sucking Pest Sprays',
+    conventionalType: 'pesticide',
+    conventionalPurpose: 'Control aphids, whiteflies, thrips, and jassids',
+    naturalAlternative: 'Neem Seed Kernel Extract (NSKE 5%) or Cold-Pressed Neem Oil + Sticky Traps',
+    naturalAlternativeTa: '5% வேப்பங்கொட்டை கரைசல் (NSKE) + மஞ்சள் ஒட்டுப்பொறி',
+    category: 'biopesticide',
+    ingredients: [
+      '50g crushed dry neem seed kernels per litre of water (for NSKE 5%), OR 3 ml cold-pressed neem oil (1500 ppm) per litre',
+      '1 ml mild soap solution as natural emulsifier (for neem oil)',
+      'Yellow/Blue sticky traps (12–15 per acre)',
+    ],
+    localAvailability: 'Neem seeds collected locally during May–July; cold-pressed oil stocked by rural bio-stores.',
+    preparationProcess: [
+      'Soak 5 kg powdered neem seed kernels in 10 litres water overnight (12 hours).',
+      'Squeeze through muslin cloth and dilute filtrate to 100 litres for 1 acre (5% NSKE).',
+      'Add 100 ml mild soap solution so spray spreads evenly on leaf undersides.',
+    ],
+    applicationMethod: 'Foliar spray targeting undersides of leaves + place sticky traps 15 cm above crop canopy.',
+    appropriateCrops: ['Tomato', 'Chilli', 'Cotton', 'Okra', 'Brinjal'],
+    dosage: 'NSKE 5% (50g kernel/L) or Neem Oil 1500 ppm @ 3 ml/L (~400–500 L spray volume/ha).',
+    dosageScientificNote:
+      'ICAR-NCIPM validated antifeedant and insect growth regulator action at early pest incidence.',
+    frequency: 'Every 7–10 days during vegetative & early flowering stage when pests first appear.',
+    costEstimateInr: '₹450 – ₹900 / acre per spray',
+    limitations: [
+      'Acts primarily as an antifeedant and repellent — does NOT cause instant knockdown like synthetic neonicotinoids.',
+      'Less effective once whitefly or thrips populations reach severe epidemic threshold (>10–15/leaf) or after viral transmission occurs.',
+    ],
+    precautions: [
+      'Spray only in early morning or late afternoon (after 4 PM) to prevent leaf scorch and protect foraging bees.',
+      'Test on 5–10 plants first if weather is above 36°C.',
+    ],
+  },
+  {
+    id: 'alt-carbendazim-trichoderma',
+    conventionalProduct: 'Carbendazim / Chemical Soil Drench Fungicides',
+    conventionalType: 'fungicide',
+    conventionalPurpose: 'Seed treatment and root-rot / damping-off wilt suppression',
+    naturalAlternative: 'Trichoderma viride + Pseudomonas fluorescens Bio-Control',
+    naturalAlternativeTa: 'டிரைக்கோடெர்மா விரிடி + சூடோமோனாஸ் புளோரசன்ஸ்',
+    category: 'biopesticide',
+    ingredients: [
+      'Trichoderma viride formulation (min. 2 × 10^6 CFU/g)',
+      'Pseudomonas fluorescens talc/liquid formulation',
+      'Well-decomposed moist Farmyard Manure (FYM) for multiplication',
+    ],
+    localAvailability: 'Available at State Agriculture Depots, TNAU/KVK outlets, and certified bio-labs.',
+    preparationProcess: [
+      'Mix 2.5 kg Trichoderma viride with 50 kg moist, well-cured FYM or compost.',
+      'Cover with gunny sacks under shade for 10–14 days, misting water every 3 days to keep moist.',
+    ],
+    applicationMethod: 'Seed treatment (10g/kg seed) + soil enrichment around root zone before planting.',
+    appropriateCrops: ['Tomato', 'Groundnut', 'Banana', 'Turmeric', 'Pulses', 'Paddy'],
+    dosage: 'Seed treatment: 4–10g/kg seed; Soil application: 2.5 kg/ha incubated in 50 kg FYM.',
+    dosageScientificNote:
+      'Preventive biological antagonism (mycoparasitism & competitive exclusion) supported by ICAR biocontrol protocols.',
+    frequency: 'At seed sowing, transplanting dip, and 30 days after planting in wilt-prone soils.',
+    costEstimateInr: '₹350 – ₹650 / acre',
+    limitations: [
+      'Preventive tool — cannot cure plants whose vascular xylem is already severely clogged by Fusarium or bacterial wilt.',
+      'Killed rapidly if soil is drenched with chemical fungicides within 15 days.',
+    ],
+    precautions: [
+      'Check manufacturing date and CFU viability; avoid packets stored in hot tin sheds.',
+      'Uproot and destroy severely wilted plants away from irrigation channels.',
+    ],
+  },
+  {
+    id: 'alt-synthetic-basal-fym-greenmanure',
+    conventionalProduct: 'Heavy Chemical Basal Fertilizer Mixes (NPK 17:17:17 / 20:20:0)',
+    conventionalType: 'soil-amendment',
+    conventionalPurpose: 'Building baseline soil fertility and organic structure before planting',
+    naturalAlternative: 'Farmyard Manure (FYM) + Green Manure (Dhaincha / Sunnhemp) + Neem Cake',
+    naturalAlternativeTa: 'தொழு உரம் + பசுந்தாள் உரம் (தக்கைப்பூண்டு) + வேப்பம் புண்ணாக்கு',
+    category: 'green-manure',
+    ingredients: [
+      'Well-rotted Farmyard Manure (FYM)',
+      'Green manure seeds: Dhaincha (Sesbania aculeata) or Sunnhemp (Crotalaria juncea)',
+      'De-oiled Neem Cake (for slow-release N and nematode deterrence)',
+    ],
+    localAvailability: 'Cow dung & FYM sourced from local dairy farms; green manure seeds via agri depots.',
+    preparationProcess: [
+      'Sow Dhaincha or Sunnhemp 45–50 days before main crop sowing.',
+      'Plough green biomass back into moist soil right at 50% flowering stage (before woody stems form).',
+      'Allow 10–14 days for decomposition before transplanting paddy or vegetables.',
+    ],
+    applicationMethod: 'In-situ ploughing of green manure + basal broadcast of cured FYM & neem cake.',
+    appropriateCrops: ['Paddy', 'Sugarcane', 'Turmeric', 'Banana', 'Vegetables'],
+    dosage: 'FYM: 10–12.5 tonnes/ha; Green manure seed: 25–30 kg/ha; Neem cake: 250 kg/ha.',
+    dosageScientificNote:
+      'A well-grown Sesbania crop adds ~60–80 kg biologically fixed N/ha plus substantial organic biomass.',
+    frequency: 'Once per season prior to main crop planting.',
+    costEstimateInr: '₹4,500 – ₹7,500 / acre (varies by local dung transport cost)',
+    limitations: [
+      'Requires 45–60 days pre-season land window and light irrigation/rain to establish green manure.',
+      'Nutrient ratio in FYM varies widely depending on animal feed and storage method.',
+    ],
+    precautions: [
+      'Never incorporate fresh green manure and transplant seedlings the next day — decomposition heat & organic acids can injure young roots.',
+      'Ensure FYM is fully decomposed to avoid white grub infestation.',
+    ],
+  },
+  {
+    id: 'alt-chlorpyrifos-neemcake',
+    conventionalProduct: 'Soil Granular Insecticides (Chlorpyrifos / Carbofuran)',
+    conventionalType: 'pesticide',
+    conventionalPurpose: 'Managing root-knot nematodes, termites, and soil grubs',
+    naturalAlternative: 'De-oiled Neem Cake + Paecilomyces / Solarization',
+    naturalAlternativeTa: 'வேப்பம் புண்ணாக்கு + கோடை உழவு (மண் சூரிய வெப்பமாக்கல்)',
+    category: 'neem-cake',
+    ingredients: [
+      'Pure de-oiled Neem Cake powder/granules',
+      'Deep summer ploughing / clear polythene nursery solarization',
+    ],
+    localAvailability: 'Available at oil mills, FPOs, and cattle-feed/agri dealers.',
+    preparationProcess: [
+      'Crush coarse neem cake chunks into uniform meal.',
+      'Mix evenly with dry compost or FYM before final harrowing.',
+    ],
+    applicationMethod: 'Broadcast and incorporate into top 15 cm soil 7–10 days before planting.',
+    appropriateCrops: ['Tomato', 'Brinjal', 'Banana', 'Groundnut', 'Cardamom'],
+    dosage: '250 kg/ha (approx. 100 kg/acre) incorporated into nursery beds or planting rows.',
+    dosageScientificNote:
+      'Reduces nematode egg hatching and acts as a slow-release organic nitrogen source (~4% N).',
+    frequency: 'Once at land preparation, plus 25–50g/plant ring application in orchards.',
+    costEstimateInr: '₹2,600 – ₹3,400 / acre',
+    limitations: [
+      'Suppresses nematode buildup gradually; does not eradicate established severe root-knot galling mid-season.',
+      'Adulterated neem cake mixed with saw-dust performs poorly — buy from verified oil mills.',
+    ],
+    precautions: [
+      'Keep neem cake away from livestock feeding troughs.',
+      'Combine with marigold trap crops and crop rotation for nematode-heavy fields.',
+    ],
+  },
+];

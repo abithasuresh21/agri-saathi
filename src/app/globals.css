@@ -1,26 +1,117 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+  --font-heading: var(--font-heading), "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-forest-950: #0c2918;
+  --color-forest-900: #143d25;
+  --color-forest-800: #1b5132;
+  --color-forest-700: #236841;
+  --color-leaf-600: #2f855a;
+  --color-leaf-500: #3ca36e;
+  --color-leaf-100: #e7f6ed;
+  --color-cream-50: #fcfaf5;
+  --color-cream-100: #f6f1e6;
+  --color-cream-200: #ebe2ce;
+  --color-harvest-500: #c77d23;
+  --color-harvest-100: #fdf3e3;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  --background: #fcfaf5;
+  --foreground: #14281d;
+  --card: #ffffff;
+  --card-foreground: #14281d;
+  --popover: #ffffff;
+  --popover-foreground: #14281d;
+  --primary: #184e30;
+  --primary-foreground: #ffffff;
+  --secondary: #eef5ef;
+  --secondary-foreground: #143d25;
+  --muted: #f3efe4;
+  --muted-foreground: #4c6255;
+  --accent: #e5f3e9;
+  --accent-foreground: #143d25;
+  --destructive: #b91c1c;
+  --border: #dfe4da;
+  --input: #cfd8ca;
+  --ring: #2f855a;
+  --radius: 0.75rem;
+  --sidebar: #f6f1e6;
+  --sidebar-foreground: #14281d;
+  --sidebar-primary: #184e30;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e7f6ed;
+  --sidebar-accent-foreground: #143d25;
+  --sidebar-border: #dfe4da;
+  --sidebar-ring: #2f855a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-leaf-100 selection:text-forest-900;
+  }
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: max(1rem, 1em);
+  }
+  :focus-visible {
+    outline: 3px solid #2f855a;
+    outline-offset: 2px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.touch-target {
+  min-height: 48px;
+}
+
+.agri-card-hover {
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+.agri-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgba(20, 61, 37, 0.14);
 }
